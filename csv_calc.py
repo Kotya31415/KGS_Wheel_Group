@@ -44,7 +44,7 @@ with open(filename, "r", encoding="utf-8-sig", newline="") as f:
     last_position = float(rows[-1][column])
 
 # 計算
-denominator = 6 * math.pi * abs(last_position) / 360
+denominator = 6.4 * math.pi * abs(last_position) / 360
 
 value = float(input("計算する数値を入力してください: "))
 result = 1 - (value / denominator)
